@@ -103,7 +103,7 @@ export function App() {
     <div className="container">
       <header className="header">
         <div className="brand">
-          <h1>PRISM-SFC — Microservice Chain &amp; Edge Orchestrator</h1>
+          <h1>PRISM-SFC — SFC Orchestration &amp; Edge Placement</h1>
           <div className="badges">
             <span className="badge">{status.sim_state}</span>
             <span className="badge">t = {status.simulation_time_s.toFixed(1)} s</span>

@@ -2,7 +2,7 @@
 
 # PRISM-SFC
 
-### *Network-Aware Formation, Placement, and Optimization of Microservice Chains Across Kubernetes Edge Worker Nodes*
+### *Predictive and SLO-Constrained SFC Orchestration of DAG-Based Microservice Chains Across Kubernetes Edge Worker Nodes*
 
 [![Status](https://img.shields.io/badge/Status-Phase%207%20Complete-2e5bff?style=for-the-badge)]()
 [![Python](https://img.shields.io/badge/Python-3.14-3776ab?style=for-the-badge&logo=python&logoColor=white)]()
