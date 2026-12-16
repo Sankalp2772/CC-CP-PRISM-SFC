@@ -1,0 +1,9 @@
+# PRISM-SFC Phase 6.4 — Feasibility & Bounded Repair Configuration
+seed: 42
+cpsat_timeout_s: 2.0
+max_repair_attempts: 1
+slo_safety_margin_ms: 5.0
+scale_factor: 1000
+tie_breaking: lexicographic_node_id
+hysteresis_min_improvement_ms: 5.0
+migration_bandwidth_overhead_mbps: 20.0

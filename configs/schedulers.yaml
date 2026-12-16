@@ -1,0 +1,12 @@
+# PRISM-SFC Heuristic Scheduler Configuration (Phase 6.3)
+
+seed: 42
+tie_breaking: "lexicographic_node_id"
+default_ordering: "hybrid_critical_path_topological"
+
+benchmark:
+  duration_s: 10.0
+  scenarios:
+    stationary_rps: 25.0
+    variable_ramp_peak_rps: 55.0
+    bursty_peak_rps: 90.0

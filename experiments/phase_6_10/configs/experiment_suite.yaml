@@ -1,0 +1,14 @@
+# PRISM-SFC Phase 6.10 — Master Experimental Suite Configuration
+seeds: [42, 43, 44, 45, 46]
+eval_seed_offset: 1000
+rl_train_episodes: 15
+rl_eval_episodes: 5
+rl_max_steps: 8
+workload_rates_rps:
+  light: 15.0
+  moderate: 25.0
+  high: 55.0
+  near_capacity: 85.0
+scalability_node_counts: [5, 10, 20]
+slo_safety_margin_ms: 5.0
+repair_timeout_s: 2.0

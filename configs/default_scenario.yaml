@@ -1,0 +1,62 @@
+# Illustrative PRISM-SFC Default Scenario Configuration (Phase 6.1)
+# All numerical values are illustrative/configurable parameters, not measured hardware specs.
+
+seeds:
+  workload_seed: 42
+  network_seed: 101
+  algorithm_seed: 202
+
+simulation:
+  duration_s: 10.0
+  arrival_rate_rps: 20.0
+
+# Illustrative 5-node heterogeneous Kubernetes edge cluster
+nodes:
+  - node_id: edge-node-01
+    cpu_capacity_vcpu: 4.0
+    memory_capacity_mb: 8192
+    speed_factor: 1.0
+  - node_id: edge-node-02
+    cpu_capacity_vcpu: 8.0
+    memory_capacity_mb: 16384
+    speed_factor: 1.2
+  - node_id: edge-node-03
+    cpu_capacity_vcpu: 16.0
+    memory_capacity_mb: 32768
+    speed_factor: 1.5
+  - node_id: edge-node-04
+    cpu_capacity_vcpu: 16.0
+    memory_capacity_mb: 65536
+    speed_factor: 1.8
+  - node_id: edge-node-05
+    cpu_capacity_vcpu: 4.0
+    memory_capacity_mb: 4096
+    speed_factor: 0.8
+
+# Illustrative inter-node links
+links:
+  - link_id: link-1-2
+    source_node: edge-node-01
+    target_node: edge-node-02
+    base_latency_ms: 4.0
+    bandwidth_capacity_mbps: 500.0
+  - link_id: link-2-3
+    source_node: edge-node-02
+    target_node: edge-node-03
+    base_latency_ms: 6.0
+    bandwidth_capacity_mbps: 1000.0
+  - link_id: link-3-4
+    source_node: edge-node-03
+    target_node: edge-node-04
+    base_latency_ms: 5.0
+    bandwidth_capacity_mbps: 1000.0
+  - link_id: link-1-5
+    source_node: edge-node-01
+    target_node: edge-node-05
+    base_latency_ms: 12.0
+    bandwidth_capacity_mbps: 200.0
+  - link_id: link-2-5
+    source_node: edge-node-02
+    target_node: edge-node-05
+    base_latency_ms: 10.0
+    bandwidth_capacity_mbps: 250.0

@@ -1,0 +1,23 @@
+# PRISM-SFC Phase 6.5 — MAPPO Configuration (Initial Documented Values)
+seed: 42
+num_agents: 9
+num_actions: 5
+hidden_dim: 64
+ms_embedding_dim: 16
+gamma: 0.99
+gae_lambda: 0.95
+clip_eps: 0.2
+entropy_coef: 0.01
+value_coef: 0.5
+learning_rate: 0.0003
+ppo_epochs: 4
+batch_size: 16
+rollout_steps: 16
+smoke_episodes: 5
+eval_episodes: 3
+reward_weights:
+  latency: 1.0
+  imbalance: 0.5
+  congestion: 0.5
+  migration: 0.2
+  stability: 0.1

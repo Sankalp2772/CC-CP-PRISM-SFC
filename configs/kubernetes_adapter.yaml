@@ -1,0 +1,15 @@
+# PRISM-SFC Phase 6.9 — Kubernetes Adapter Configuration
+# Default execution mode is simulation; kubernetes mode requires PRISM_EXECUTION_MODE=kubernetes.
+execution_mode: simulation
+adapter_enabled: false
+write_enabled: false
+context: ""
+namespace: prism-sfc-test
+allowed_namespaces:
+  - prism-sfc-test
+operation_timeout_s: 10.0
+readiness_timeout_s: 30.0
+polling_interval_s: 2.0
+exclude_control_plane: true
+prometheus_endpoint: ""
+label_selector: "app.kubernetes.io/part-of=prism-sfc"

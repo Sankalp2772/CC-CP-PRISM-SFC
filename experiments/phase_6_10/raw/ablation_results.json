@@ -1,0 +1,11 @@
+{
+  "repair_disabled": {
+    "feasible": false,
+    "violations": 2
+  },
+  "repair_enabled": {
+    "repaired": true,
+    "hamming_distance": 3,
+    "solver_status": "OPTIMAL"
+  }
+}

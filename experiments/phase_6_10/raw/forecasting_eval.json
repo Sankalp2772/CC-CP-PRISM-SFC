@@ -1,0 +1,64 @@
+{
+  "stationary": {
+    "selected_predictors": {
+      "latency": "persistence",
+      "bandwidth": "persistence"
+    },
+    "test_metrics": {
+      "sample_count": 85,
+      "time_range_s": [
+        98.0,
+        114.0
+      ],
+      "inference_latency_ms_total": 0.8327000105055049,
+      "inference_latency_ms_per_sample": 0.00979647071182947,
+      "xgboost_latency": {
+        "mae": 0.006079578399658203,
+        "rmse": 0.00648696155800372
+      },
+      "persistence_latency": {
+        "mae": 0.0,
+        "rmse": 0.0
+      },
+      "xgboost_bandwidth": {
+        "mae": 0.6636627197265625,
+        "rmse": 0.707534548104502
+      },
+      "persistence_bandwidth": {
+        "mae": 0.0,
+        "rmse": 0.0
+      }
+    }
+  },
+  "bursty": {
+    "selected_predictors": {
+      "latency": "persistence",
+      "bandwidth": "persistence"
+    },
+    "test_metrics": {
+      "sample_count": 85,
+      "time_range_s": [
+        98.0,
+        114.0
+      ],
+      "inference_latency_ms_total": 1.0905000090133399,
+      "inference_latency_ms_per_sample": 0.012829411870745175,
+      "xgboost_latency": {
+        "mae": 0.006079578399658203,
+        "rmse": 0.00648696155800372
+      },
+      "persistence_latency": {
+        "mae": 0.0,
+        "rmse": 0.0
+      },
+      "xgboost_bandwidth": {
+        "mae": 0.6636627197265625,
+        "rmse": 0.707534548104502
+      },
+      "persistence_bandwidth": {
+        "mae": 0.0,
+        "rmse": 0.0
+      }
+    }
+  }
+}

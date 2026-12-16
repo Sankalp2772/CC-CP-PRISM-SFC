@@ -1,0 +1,23 @@
+# PRISM-SFC XGBoost Network Forecasting Configuration (Phase 6.2)
+# Initial documented configuration values; adjustable for experimental tuning.
+
+seed: 42
+sampling_interval_s: 0.5
+horizon_steps: 2          # Delta t = 1.0s at 0.5s sampling interval
+lag_window: 3
+rolling_window: 4
+staleness_threshold_s: 2.0
+
+split_ratios:
+  train: 0.70
+  val: 0.15
+  test: 0.15
+
+xgboost_params:
+  n_estimators: 60
+  max_depth: 4
+  learning_rate: 0.1
+  subsample: 0.9
+  colsample_bytree: 0.9
+
+artifact_dir: "results/forecasting_models"

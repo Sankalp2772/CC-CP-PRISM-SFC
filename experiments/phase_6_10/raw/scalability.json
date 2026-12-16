@@ -1,0 +1,20 @@
+{
+  "5": {
+    "num_nodes": 5,
+    "admitted": true,
+    "candidate_gen_time_ms": 3.036699999938719,
+    "validation_time_ms": 0.13089999265503138
+  },
+  "10": {
+    "num_nodes": 10,
+    "admitted": true,
+    "candidate_gen_time_ms": 8.069400006206706,
+    "validation_time_ms": 0.13179999950807542
+  },
+  "20": {
+    "num_nodes": 20,
+    "admitted": true,
+    "candidate_gen_time_ms": 24.823200001264922,
+    "validation_time_ms": 0.17210000078193843
+  }
+}

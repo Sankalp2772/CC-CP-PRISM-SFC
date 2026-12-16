@@ -1,0 +1,4 @@
+# Shared Resource and Bandwidth Validation (Phase 5.5)
+
+- **Shared Microservices:** Each microservice $i \in V$ has one active pod instance; its memory $d_i^{\text{mem}}$ and CPU $d_i^{\text{cpu}}(\lambda_i(t))$ are counted **once** on its assigned node $n(i)$—never duplicated per workflow.
+- **Shared-Link Bandwidth:** Candidate incremental traffic $B_l^{\text{cand}}(t) = \sum_{(i,j)\in E, l \in P(n(i),n(j))} b_{i,j}(t)$ must satisfy $B_l^{\text{existing}}(t) + B_l^{\text{cand}}(t) \le B_l^{\text{cap}}$ (equivalently $B_l^{\text{cand}}(t) \le \tilde{B}_l^{\text{avail}}(t)$), ensuring existing traffic is never double-counted. Ordinary XGBoost does not provide calibrated prediction intervals; stale/missing forecasts trigger conservative fallback $\tilde{B}_l^{\text{avail}} = B_l^{\text{fallback}}$.

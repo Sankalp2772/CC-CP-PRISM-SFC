@@ -1,0 +1,12 @@
+{
+  "B4_forecasting_disabled": {
+    "admitted": true,
+    "mean_latency_ms": 17.962962962962962,
+    "solver_time_ms": 0.09969998791348189
+  },
+  "B5_validation_selected_persistence": {
+    "admitted": true,
+    "mean_latency_ms": 17.962962962962962,
+    "solver_time_ms": 0.09109999518841505
+  }
+}

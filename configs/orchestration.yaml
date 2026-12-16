@@ -1,0 +1,11 @@
+# PRISM-SFC Phase 6.7 — Integrated Orchestration Configuration
+seed: 42
+default_scheduler: B4
+slo_safety_margin_ms: 5.0
+repair_timeout_s: 2.0
+rescheduling_cooldown_s: 10.0
+hysteresis_min_improvement_ms: 5.0
+migration_bandwidth_overhead_mbps: 20.0
+cpu_pressure_threshold: 0.85
+mem_pressure_threshold: 0.85
+link_congestion_threshold: 0.85

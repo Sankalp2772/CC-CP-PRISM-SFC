@@ -1,0 +1,66 @@
+{
+  "random": {
+    "mean_latency_ms": 57.38837962962964,
+    "std_latency_ms": 1.5589338109931454,
+    "mean_reward": 2.2724605437433305,
+    "std_reward": 0.11357323465486949,
+    "mean_pre_repair_feasibility": 0.835,
+    "mean_repair_rate": 0.155
+  },
+  "B1": {
+    "mean_latency_ms": 39.27777777777778,
+    "std_latency_ms": 0.0,
+    "mean_reward": 4.478911591183681,
+    "std_reward": 0.0,
+    "mean_pre_repair_feasibility": 1.0,
+    "mean_repair_rate": 0.0
+  },
+  "B2": {
+    "mean_latency_ms": 62.910000000000004,
+    "std_latency_ms": 0.20219283974573193,
+    "mean_reward": 2.7270152796821554,
+    "std_reward": 0.014017291004540793,
+    "mean_pre_repair_feasibility": 1.0,
+    "mean_repair_rate": 0.0
+  },
+  "B3": {
+    "mean_latency_ms": 39.27777777777778,
+    "std_latency_ms": 0.0,
+    "mean_reward": 4.478911591183681,
+    "std_reward": 0.0,
+    "mean_pre_repair_feasibility": 1.0,
+    "mean_repair_rate": 0.0
+  },
+  "B4": {
+    "mean_latency_ms": 17.962962962962962,
+    "std_latency_ms": 0.0,
+    "mean_reward": 6.81080015615534,
+    "std_reward": 0.0,
+    "mean_pre_repair_feasibility": 1.0,
+    "mean_repair_rate": 0.0
+  },
+  "B5": {
+    "mean_latency_ms": 17.962962962962962,
+    "std_latency_ms": 0.0,
+    "mean_reward": 6.81080015615534,
+    "std_reward": 0.0,
+    "mean_pre_repair_feasibility": 1.0,
+    "mean_repair_rate": 0.0
+  },
+  "MAPPO_det": {
+    "mean_latency_ms": 39.19138888888889,
+    "std_latency_ms": 17.10986821709561,
+    "mean_reward": 4.947938896675714,
+    "std_reward": 1.4761538880775225,
+    "mean_pre_repair_feasibility": 0.8800000000000001,
+    "mean_repair_rate": 0.12
+  },
+  "CentralizedPPO_det": {
+    "mean_latency_ms": 54.3837037037037,
+    "std_latency_ms": 8.653366892336662,
+    "mean_reward": 4.12546344247548,
+    "std_reward": 0.6904779277294281,
+    "mean_pre_repair_feasibility": 0.8,
+    "mean_repair_rate": 0.2
+  }
+}

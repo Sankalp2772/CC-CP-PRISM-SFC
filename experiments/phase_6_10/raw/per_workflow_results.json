@@ -1,0 +1,176 @@
+{
+  "B1": {
+    "w1-browsing": {
+      "slo_threshold_ms": 60.0,
+      "sample_count": 20,
+      "mean_ms": 14.666666666666668,
+      "p50_ms": 14.666666666666668,
+      "p95_ms": 14.666666666666668,
+      "violation_count": 0,
+      "violation_rate": 0.0
+    },
+    "w2-order": {
+      "slo_threshold_ms": 100.0,
+      "sample_count": 20,
+      "mean_ms": 42.666666666666664,
+      "p50_ms": 42.66666666666667,
+      "p95_ms": 42.66666666666667,
+      "violation_count": 0,
+      "violation_rate": 0.0
+    },
+    "w3-payment": {
+      "slo_threshold_ms": 140.0,
+      "sample_count": 20,
+      "mean_ms": 60.5,
+      "p50_ms": 60.5,
+      "p95_ms": 60.5,
+      "violation_count": 0,
+      "violation_rate": 0.0
+    }
+  },
+  "B3": {
+    "w1-browsing": {
+      "slo_threshold_ms": 60.0,
+      "sample_count": 20,
+      "mean_ms": 14.666666666666668,
+      "p50_ms": 14.666666666666668,
+      "p95_ms": 14.666666666666668,
+      "violation_count": 0,
+      "violation_rate": 0.0
+    },
+    "w2-order": {
+      "slo_threshold_ms": 100.0,
+      "sample_count": 20,
+      "mean_ms": 42.666666666666664,
+      "p50_ms": 42.66666666666667,
+      "p95_ms": 42.66666666666667,
+      "violation_count": 0,
+      "violation_rate": 0.0
+    },
+    "w3-payment": {
+      "slo_threshold_ms": 140.0,
+      "sample_count": 20,
+      "mean_ms": 60.5,
+      "p50_ms": 60.5,
+      "p95_ms": 60.5,
+      "violation_count": 0,
+      "violation_rate": 0.0
+    }
+  },
+  "B4": {
+    "w1-browsing": {
+      "slo_threshold_ms": 60.0,
+      "sample_count": 20,
+      "mean_ms": 6.666666666666667,
+      "p50_ms": 6.666666666666667,
+      "p95_ms": 6.666666666666667,
+      "violation_count": 0,
+      "violation_rate": 0.0
+    },
+    "w2-order": {
+      "slo_threshold_ms": 100.0,
+      "sample_count": 20,
+      "mean_ms": 18.33333333333333,
+      "p50_ms": 18.333333333333332,
+      "p95_ms": 18.333333333333332,
+      "violation_count": 0,
+      "violation_rate": 0.0
+    },
+    "w3-payment": {
+      "slo_threshold_ms": 140.0,
+      "sample_count": 20,
+      "mean_ms": 28.888888888888893,
+      "p50_ms": 28.888888888888886,
+      "p95_ms": 28.888888888888886,
+      "violation_count": 0,
+      "violation_rate": 0.0
+    }
+  },
+  "B5": {
+    "w1-browsing": {
+      "slo_threshold_ms": 60.0,
+      "sample_count": 20,
+      "mean_ms": 6.666666666666667,
+      "p50_ms": 6.666666666666667,
+      "p95_ms": 6.666666666666667,
+      "violation_count": 0,
+      "violation_rate": 0.0
+    },
+    "w2-order": {
+      "slo_threshold_ms": 100.0,
+      "sample_count": 20,
+      "mean_ms": 18.33333333333333,
+      "p50_ms": 18.333333333333332,
+      "p95_ms": 18.333333333333332,
+      "violation_count": 0,
+      "violation_rate": 0.0
+    },
+    "w3-payment": {
+      "slo_threshold_ms": 140.0,
+      "sample_count": 20,
+      "mean_ms": 28.888888888888893,
+      "p50_ms": 28.888888888888886,
+      "p95_ms": 28.888888888888886,
+      "violation_count": 0,
+      "violation_rate": 0.0
+    }
+  },
+  "MAPPO": {
+    "w1-browsing": {
+      "slo_threshold_ms": 60.0,
+      "sample_count": 20,
+      "mean_ms": 23.18333333333333,
+      "p50_ms": 26.333333333333332,
+      "p95_ms": 26.333333333333332,
+      "violation_count": 0,
+      "violation_rate": 0.0
+    },
+    "w2-order": {
+      "slo_threshold_ms": 100.0,
+      "sample_count": 20,
+      "mean_ms": 47.62777777777779,
+      "p50_ms": 50.77777777777778,
+      "p95_ms": 50.77777777777778,
+      "violation_count": 0,
+      "violation_rate": 0.0
+    },
+    "w3-payment": {
+      "slo_threshold_ms": 140.0,
+      "sample_count": 20,
+      "mean_ms": 60.29444444444442,
+      "p50_ms": 63.44444444444444,
+      "p95_ms": 63.44444444444444,
+      "violation_count": 0,
+      "violation_rate": 0.0
+    }
+  },
+  "CentralizedPPO": {
+    "w1-browsing": {
+      "slo_threshold_ms": 60.0,
+      "sample_count": 20,
+      "mean_ms": 19.733333333333327,
+      "p50_ms": 20.833333333333332,
+      "p95_ms": 20.833333333333332,
+      "violation_count": 0,
+      "violation_rate": 0.0
+    },
+    "w2-order": {
+      "slo_threshold_ms": 100.0,
+      "sample_count": 20,
+      "mean_ms": 52.983333333333334,
+      "p50_ms": 52.083333333333336,
+      "p95_ms": 56.583333333333336,
+      "violation_count": 0,
+      "violation_rate": 0.0
+    },
+    "w3-payment": {
+      "slo_threshold_ms": 140.0,
+      "sample_count": 20,
+      "mean_ms": 85.65,
+      "p50_ms": 84.75,
+      "p95_ms": 89.25,
+      "violation_count": 0,
+      "violation_rate": 0.0
+    }
+  }
+}

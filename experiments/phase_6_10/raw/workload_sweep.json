@@ -1,0 +1,210 @@
+{
+  "light": {
+    "B1": {
+      "scheduler_id": "B1_FirstFit",
+      "decision_time_ms": 0.2398999931756407,
+      "locally_feasible": true,
+      "mean_cpu_utilization": 0.3125,
+      "mean_mem_utilization": 0.103125,
+      "placement_imbalance_cpu_std": 0.40697051490249264,
+      "predicted_chain_latency_ms": 32.233333333333334,
+      "changed_assignments": 9
+    },
+    "B2": {
+      "scheduler_id": "B2_BestFit",
+      "decision_time_ms": 0.25100000493694097,
+      "locally_feasible": true,
+      "mean_cpu_utilization": 0.4,
+      "mean_mem_utilization": 0.2,
+      "placement_imbalance_cpu_std": 0.44300112866673375,
+      "predicted_chain_latency_ms": 52.775000000000006,
+      "changed_assignments": 9
+    },
+    "B3": {
+      "scheduler_id": "B3_NetworkAwareGreedy",
+      "decision_time_ms": 0.7695000094827265,
+      "locally_feasible": true,
+      "mean_cpu_utilization": 0.3125,
+      "mean_mem_utilization": 0.103125,
+      "placement_imbalance_cpu_std": 0.40697051490249264,
+      "predicted_chain_latency_ms": 32.233333333333334,
+      "changed_assignments": 9
+    },
+    "B4": {
+      "scheduler_id": "B4_ChainAwareGreedy",
+      "decision_time_ms": 1.9546999974409118,
+      "locally_feasible": true,
+      "mean_cpu_utilization": 0.125,
+      "mean_mem_utilization": 0.0234375,
+      "placement_imbalance_cpu_std": 0.19364916731037085,
+      "predicted_chain_latency_ms": 14.61111111111111,
+      "changed_assignments": 9
+    },
+    "B5": {
+      "scheduler_id": "B5_PredictiveNetworkAware",
+      "decision_time_ms": 1.982499990845099,
+      "locally_feasible": true,
+      "mean_cpu_utilization": 0.125,
+      "mean_mem_utilization": 0.0234375,
+      "placement_imbalance_cpu_std": 0.19364916731037085,
+      "predicted_chain_latency_ms": 14.61111111111111,
+      "changed_assignments": 9
+    }
+  },
+  "moderate": {
+    "B1": {
+      "scheduler_id": "B1_FirstFit",
+      "decision_time_ms": 0.22309999621938914,
+      "locally_feasible": true,
+      "mean_cpu_utilization": 0.3125,
+      "mean_mem_utilization": 0.103125,
+      "placement_imbalance_cpu_std": 0.40697051490249264,
+      "predicted_chain_latency_ms": 32.233333333333334,
+      "changed_assignments": 9
+    },
+    "B2": {
+      "scheduler_id": "B2_BestFit",
+      "decision_time_ms": 0.2209999947808683,
+      "locally_feasible": true,
+      "mean_cpu_utilization": 0.4,
+      "mean_mem_utilization": 0.2,
+      "placement_imbalance_cpu_std": 0.44300112866673375,
+      "predicted_chain_latency_ms": 52.775000000000006,
+      "changed_assignments": 9
+    },
+    "B3": {
+      "scheduler_id": "B3_NetworkAwareGreedy",
+      "decision_time_ms": 0.7416000007651746,
+      "locally_feasible": true,
+      "mean_cpu_utilization": 0.3125,
+      "mean_mem_utilization": 0.103125,
+      "placement_imbalance_cpu_std": 0.40697051490249264,
+      "predicted_chain_latency_ms": 32.233333333333334,
+      "changed_assignments": 9
+    },
+    "B4": {
+      "scheduler_id": "B4_ChainAwareGreedy",
+      "decision_time_ms": 1.7730999970808625,
+      "locally_feasible": true,
+      "mean_cpu_utilization": 0.125,
+      "mean_mem_utilization": 0.0234375,
+      "placement_imbalance_cpu_std": 0.19364916731037085,
+      "predicted_chain_latency_ms": 14.61111111111111,
+      "changed_assignments": 9
+    },
+    "B5": {
+      "scheduler_id": "B5_PredictiveNetworkAware",
+      "decision_time_ms": 1.7840999935287982,
+      "locally_feasible": true,
+      "mean_cpu_utilization": 0.125,
+      "mean_mem_utilization": 0.0234375,
+      "placement_imbalance_cpu_std": 0.19364916731037085,
+      "predicted_chain_latency_ms": 14.61111111111111,
+      "changed_assignments": 9
+    }
+  },
+  "high": {
+    "B1": {
+      "scheduler_id": "B1_FirstFit",
+      "decision_time_ms": 0.2367000124650076,
+      "locally_feasible": true,
+      "mean_cpu_utilization": 0.3125,
+      "mean_mem_utilization": 0.103125,
+      "placement_imbalance_cpu_std": 0.40697051490249264,
+      "predicted_chain_latency_ms": 32.233333333333334,
+      "changed_assignments": 9
+    },
+    "B2": {
+      "scheduler_id": "B2_BestFit",
+      "decision_time_ms": 0.22529999841935933,
+      "locally_feasible": true,
+      "mean_cpu_utilization": 0.4,
+      "mean_mem_utilization": 0.2,
+      "placement_imbalance_cpu_std": 0.44300112866673375,
+      "predicted_chain_latency_ms": 52.775000000000006,
+      "changed_assignments": 9
+    },
+    "B3": {
+      "scheduler_id": "B3_NetworkAwareGreedy",
+      "decision_time_ms": 0.7415000000037253,
+      "locally_feasible": true,
+      "mean_cpu_utilization": 0.3125,
+      "mean_mem_utilization": 0.103125,
+      "placement_imbalance_cpu_std": 0.40697051490249264,
+      "predicted_chain_latency_ms": 32.233333333333334,
+      "changed_assignments": 9
+    },
+    "B4": {
+      "scheduler_id": "B4_ChainAwareGreedy",
+      "decision_time_ms": 1.787699991837144,
+      "locally_feasible": true,
+      "mean_cpu_utilization": 0.125,
+      "mean_mem_utilization": 0.0234375,
+      "placement_imbalance_cpu_std": 0.19364916731037085,
+      "predicted_chain_latency_ms": 14.61111111111111,
+      "changed_assignments": 9
+    },
+    "B5": {
+      "scheduler_id": "B5_PredictiveNetworkAware",
+      "decision_time_ms": 1.7879000079119578,
+      "locally_feasible": true,
+      "mean_cpu_utilization": 0.125,
+      "mean_mem_utilization": 0.0234375,
+      "placement_imbalance_cpu_std": 0.19364916731037085,
+      "predicted_chain_latency_ms": 14.61111111111111,
+      "changed_assignments": 9
+    }
+  },
+  "near_capacity": {
+    "B1": {
+      "scheduler_id": "B1_FirstFit",
+      "decision_time_ms": 0.21920001017861068,
+      "locally_feasible": true,
+      "mean_cpu_utilization": 0.3125,
+      "mean_mem_utilization": 0.103125,
+      "placement_imbalance_cpu_std": 0.40697051490249264,
+      "predicted_chain_latency_ms": 32.233333333333334,
+      "changed_assignments": 9
+    },
+    "B2": {
+      "scheduler_id": "B2_BestFit",
+      "decision_time_ms": 0.22929999977350235,
+      "locally_feasible": true,
+      "mean_cpu_utilization": 0.4,
+      "mean_mem_utilization": 0.2,
+      "placement_imbalance_cpu_std": 0.44300112866673375,
+      "predicted_chain_latency_ms": 52.775000000000006,
+      "changed_assignments": 9
+    },
+    "B3": {
+      "scheduler_id": "B3_NetworkAwareGreedy",
+      "decision_time_ms": 0.7544999971287325,
+      "locally_feasible": true,
+      "mean_cpu_utilization": 0.3125,
+      "mean_mem_utilization": 0.103125,
+      "placement_imbalance_cpu_std": 0.40697051490249264,
+      "predicted_chain_latency_ms": 32.233333333333334,
+      "changed_assignments": 9
+    },
+    "B4": {
+      "scheduler_id": "B4_ChainAwareGreedy",
+      "decision_time_ms": 1.7804999952204525,
+      "locally_feasible": true,
+      "mean_cpu_utilization": 0.125,
+      "mean_mem_utilization": 0.0234375,
+      "placement_imbalance_cpu_std": 0.19364916731037085,
+      "predicted_chain_latency_ms": 14.61111111111111,
+      "changed_assignments": 9
+    },
+    "B5": {
+      "scheduler_id": "B5_PredictiveNetworkAware",
+      "decision_time_ms": 1.6288000042550266,
+      "locally_feasible": true,
+      "mean_cpu_utilization": 0.125,
+      "mean_mem_utilization": 0.0234375,
+      "placement_imbalance_cpu_std": 0.19364916731037085,
+      "predicted_chain_latency_ms": 14.61111111111111,
+      "changed_assignments": 9
+    }
+  }
+}
