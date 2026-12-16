@@ -2,6 +2,7 @@ import { useEffect, useState } from "react";
 import { DashboardSnapshot } from "./types";
 
 const TABS = [
+  "E-Commerce Live Demo",
   "SFC Chains & SLOs",
   "Edge Topology",
   "DAG & Pods",
@@ -20,7 +21,9 @@ const WORKFLOW_CHAINS: Record<string, string[]> = {
 
 export function App() {
   const [snapshot, setSnapshot] = useState<DashboardSnapshot | null>(null);
-  const [activeTab, setActiveTab] = useState<Tab>("SFC Chains & SLOs");
+  const [activeTab, setActiveTab] = useState<Tab>("E-Commerce Live Demo");
+  const [activeDemoWf, setActiveDemoWf] = useState<string>("wf-browsing");
+  const [cartCount, setCartCount] = useState<number>(1);
   const [wsStatus, setWsStatus] = useState<"CONNECTED" | "DISCONNECTED" | "RECONNECTING">("DISCONNECTED");
   const [errorMsg, setErrorMsg] = useState<string | null>(null);
   const [controlMsg, setControlMsg] = useState<string | null>(null);
@@ -171,6 +174,113 @@ export function App() {
       </nav>
 
       <main>
+        {activeTab === "E-Commerce Live Demo" && (
+          <section className="demo-split">
+            <div className="sfc-card">
+              <div className="sfc-header">
+                <strong>ShopPRISM — E-Commerce Storefront</strong>
+                <span className="badge">Cart: {cartCount} item(s)</span>
+              </div>
+              <p style={{ fontSize: 13, color: "var(--text-secondary)", marginTop: 0 }}>
+                Click any customer action below to trigger its live microservice chain (SFC) on the PRISM-SFC backend:
+              </p>
+              <div className="controls" style={{ marginBottom: 14 }}>
+                <button
+                  className="primary"
+                  onClick={async () => {
+                    setActiveDemoWf("wf-browsing");
+                    if (status.active_microservice_count === 0) await postControl("/api/control/initial-placement");
+                    await postControl("/api/control/step", { dt_s: 2.0 });
+                  }}
+                >
+                  1. Browse Products (Browsing SFC)
+                </button>
+                <button
+                  className="primary"
+                  onClick={async () => {
+                    setCartCount((c) => c + 1);
+                    setActiveDemoWf("wf-order");
+                    if (status.active_microservice_count === 0) await postControl("/api/control/initial-placement");
+                    await postControl("/api/control/step", { dt_s: 2.0 });
+                  }}
+                >
+                  2. Place Order (Order SFC)
+                </button>
+                <button
+                  className="primary"
+                  onClick={async () => {
+                    setActiveDemoWf("wf-payment");
+                    if (status.active_microservice_count === 0) await postControl("/api/control/initial-placement");
+                    await postControl("/api/control/step", { dt_s: 2.0 });
+                  }}
+                >
+                  3. Pay Now (Payment SFC)
+                </button>
+              </div>
+              <div className="controls">
+                <button
+                  onClick={() =>
+                    postControl("/api/control/reschedule", {
+                      trigger: "WORKLOAD_INCREASE",
+                      arrival_rate_rps: 75.0,
+                      force: true,
+                    })
+                  }
+                >
+                  Simulate Flash Sale (75 rps)
+                </button>
+                <button
+                  onClick={async () => {
+                    await postControl("/api/control/fault/node", { entity_id: "edge-node-04", available: false });
+                    await postControl("/api/control/reschedule", { trigger: "NODE_FAILURE", force: true });
+                  }}
+                >
+                  Simulate Node-04 Crash &amp; Auto-Recover
+                </button>
+              </div>
+            </div>
+
+            <div className="sfc-card">
+              {(() => {
+                const wf = application.workflows.find((w) => w.workflow_id === activeDemoWf) ?? application.workflows[0];
+                const chain = WORKFLOW_CHAINS[wf?.workflow_id ?? "wf-browsing"] ?? [];
+                return (
+                  <>
+                    <div className="sfc-header">
+                      <strong>Backend SFC Trace: {wf?.name}</strong>
+                      <span className={`pill ${wf?.compliant === null ? "warn" : wf?.compliant ? "ok" : "err"}`}>
+                        {wf?.current_latency_ms !== null && wf?.current_latency_ms !== undefined
+                          ? `${wf.current_latency_ms.toFixed(2)} ms / ${wf.slo_threshold_ms} ms SLO`
+                          : "Click an action to run"}
+                      </span>
+                    </div>
+                    <div className="sfc-chain">
+                      {chain.map((ms, idx) => {
+                        const prevNode = idx > 0 ? nodeByMs[chain[idx - 1]] : null;
+                        const curNode = nodeByMs[ms];
+                        const sameNode = prevNode && curNode && prevNode === curNode;
+                        return (
+                          <span key={ms} style={{ display: "inline-flex", alignItems: "center", gap: 6 }}>
+                            {idx > 0 && (
+                              <span className="badge" style={{ fontSize: 11 }}>
+                                {sameNode ? "Co-located" : "Net Hop"}
+                              </span>
+                            )}
+                            <div className="pod-chip">
+                              <span className="svc">{ms}</span>
+                              <span className="node">{curNode ?? "UNPLACED"}</span>
+                            </div>
+                          </span>
+                        );
+                      })}
+                    </div>
+                  </>
+                );
+              })()}
+            </div>
+          </section>
+        )}
+
         {activeTab === "SFC Chains & SLOs" && (
           <section>
             {application.workflows.map((wf) => {

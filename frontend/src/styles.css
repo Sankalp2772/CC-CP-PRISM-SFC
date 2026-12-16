@@ -121,3 +121,9 @@ th { background: var(--surface); font-weight: 600; color: var(--text-secondary);
 .alert { padding: 10px 14px; border-radius: 8px; margin: 12px 0; font-size: 13px; }
 .alert.error { background: var(--err-bg); color: var(--err-text); border: 1px solid #fecaca; }
 .alert.info { background: #eff6ff; color: #1e40af; border: 1px solid #bfdbfe; }
+
+.demo-split {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(360px, 1fr));
+  gap: 16px;
+}
