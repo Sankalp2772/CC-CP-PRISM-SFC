@@ -15,6 +15,7 @@ from src.kubernetes_adapter.models import (
     NetworkTelemetryAvailability,
 )
 from src.kubernetes_adapter.placement_executor import build_minimal_node_patch, execute_deployment_patch
+from src.kubernetes_adapter.prometheus_client import PrometheusTelemetryClient
 
 
 class KubernetesAdapter:
@@ -23,6 +24,7 @@ class KubernetesAdapter:
     def __init__(self, cfg: KubernetesAdapterConfig | None = None) -> None:
         self.cfg = cfg or KubernetesAdapterConfig.from_env()
         self.client = KubernetesClientWrapper(self.cfg)
+        self.prometheus = PrometheusTelemetryClient(self.cfg.prometheus_endpoint, timeout_s=self.cfg.operation_timeout_s)
         self.history: List[ExecutionRecord] = []
 
     def status(self) -> Dict:
@@ -38,11 +40,12 @@ class KubernetesAdapter:
 
     def network_telemetry_status(self) -> NetworkTelemetryAvailability:
         if self.cfg.prometheus_endpoint:
+            ok, msg = self.prometheus.check_health()
             return NetworkTelemetryAvailability(
-                available=True,
-                source="prometheus",
-                stale=False,
-                reason="Prometheus endpoint configured.",
+                available=ok,
+                source="prometheus" if ok else "unavailable",
+                stale=not ok,
+                reason=msg,
             )
         return NetworkTelemetryAvailability()
 

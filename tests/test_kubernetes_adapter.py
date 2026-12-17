@@ -115,3 +115,34 @@ def test_k8s_api_endpoints_default_simulation() -> None:
     r_tel = client.get("/api/k8s/telemetry-availability")
     assert r_tel.status_code == 200
     assert r_tel.json()["available"] is False
+
+
+def test_prometheus_client_query_and_health(monkeypatch) -> None:
+    from src.kubernetes_adapter.prometheus_client import PrometheusTelemetryClient
+
+    class _Resp:
+        def __init__(self, status_code: int, payload: dict) -> None:
+            self.status_code = status_code
+            self._payload = payload
+
+        def raise_for_status(self) -> None:
+            if self.status_code >= 400:
+                raise RuntimeError("HTTP error")
+
+        def json(self) -> dict:
+            return self._payload
+
+    def _fake_get(url: str, **kwargs):
+        if url.endswith("/-/healthy"):
+            return _Resp(200, {})
+        q = kwargs.get("params", {}).get("query", "")
+        val = "5.5" if "latency" in q else "200.0"
+        return _Resp(200, {"data": {"result": [{"value": [1700000000, val]}]}})
+
+    monkeypatch.setattr("httpx.get", _fake_get)
+    client = PrometheusTelemetryClient("http://localhost:9090")
+    ok, _ = client.check_health()
+    assert ok is True
+    tel = client.fetch_link_telemetry(["link-1-2"], capacity_mbps=1000.0)
+    assert tel["link-1-2"].observed_latency_ms == 5.5
+    assert tel["link-1-2"].available_bandwidth_mbps == 800.0
